@@ -7253,7 +7253,7 @@
   "cases": 84,
   "horizon": 10,
   "atr": 26.70448341957458,
-  "status": "open",
+  "status": "closed",
   "ref_close": 433.38,
   "entry": 437.945,
   "stop": 397.8883,
@@ -7261,7 +7261,12 @@
   "entry_date": "2026-12-09",
   "last": 496.16,
   "unrealized": 0.13143,
-  "days": 9
+  "days": 10,
+  "outcome": 0,
+  "exit": 497.6,
+  "exit_date": "2026-12-22",
+  "ret": 0.13472,
+  "market_ret": 0.01226
  },
  {
   "id": "2026-12-09-pick-ICE",
@@ -7364,7 +7369,7 @@
   "cases": 88,
   "horizon": 10,
   "atr": 1.4588883880603178,
-  "status": "open",
+  "status": "closed",
   "ref_close": 44.07,
   "entry": 44.34,
   "stop": 42.1517,
@@ -7372,7 +7377,12 @@
   "entry_date": "2026-12-09",
   "last": 45.54,
   "unrealized": 0.02556,
-  "days": 9
+  "days": 10,
+  "outcome": 0,
+  "exit": 45.85,
+  "exit_date": "2026-12-22",
+  "ret": 0.03255,
+  "market_ret": 0.01226
  },
  {
   "id": "2026-12-09-control-SHW",
@@ -7618,7 +7628,7 @@
   "cases": 109,
   "horizon": 10,
   "atr": 22.85826491006639,
-  "status": "open",
+  "status": "closed",
   "ref_close": 737.91,
   "entry": 739.71,
   "stop": 705.4226,
@@ -7626,7 +7636,12 @@
   "entry_date": "2026-12-10",
   "last": 757.97,
   "unrealized": 0.02319,
-  "days": 8
+  "days": 10,
+  "outcome": 0,
+  "exit": 792.37,
+  "exit_date": "2026-12-23",
+  "ret": 0.06969,
+  "market_ret": 0.02629
  },
  {
   "id": "2026-12-10-control-CASY",
@@ -7642,7 +7657,7 @@
   "cases": 109,
   "horizon": 10,
   "atr": 22.85826491006639,
-  "status": "open",
+  "status": "closed",
   "ref_close": 737.91,
   "entry": 739.71,
   "stop": 705.4226,
@@ -7650,7 +7665,12 @@
   "entry_date": "2026-12-10",
   "last": 757.97,
   "unrealized": 0.02319,
-  "days": 8
+  "days": 10,
+  "outcome": 0,
+  "exit": 792.37,
+  "exit_date": "2026-12-23",
+  "ret": 0.06969,
+  "market_ret": 0.02629
  },
  {
   "id": "2026-12-10-control-APD",
@@ -7695,7 +7715,7 @@
   "cases": 55,
   "horizon": 10,
   "atr": 4.5840511138127225,
-  "status": "open",
+  "status": "closed",
   "ref_close": 190.65,
   "entry": 190.4,
   "stop": 183.5239,
@@ -7703,7 +7723,12 @@
   "entry_date": "2026-12-10",
   "last": 199.07,
   "unrealized": 0.04404,
-  "days": 8
+  "days": 10,
+  "outcome": 0,
+  "exit": 201.18,
+  "exit_date": "2026-12-23",
+  "ret": 0.05512,
+  "market_ret": 0.02629
  },
  {
   "id": "2026-12-10-control-HST",
@@ -7783,9 +7808,9 @@
   "stop": 185.669,
   "target": 208.6219,
   "entry_date": "2026-12-11",
-  "last": 192.26,
-  "unrealized": -0.00698,
-  "days": 7
+  "last": 196.99,
+  "unrealized": 0.01748,
+  "days": 9
  },
  {
   "id": "2026-12-11-pick-VRSK",
@@ -7807,9 +7832,9 @@
   "stop": 200.5106,
   "target": 231.6819,
   "entry_date": "2026-12-11",
-  "last": 206.69,
-  "unrealized": -0.02147,
-  "days": 7
+  "last": 212.48,
+  "unrealized": 0.00599,
+  "days": 9
  },
  {
   "id": "2026-12-11-pick-MCK",
@@ -7860,9 +7885,9 @@
   "stop": 67.3368,
   "target": 77.2165,
   "entry_date": "2026-12-11",
-  "last": 71.76,
-  "unrealized": 0.0145,
-  "days": 7
+  "last": 73.11,
+  "unrealized": 0.03361,
+  "days": 8
  },
  {
   "id": "2026-12-11-pick-ABBV",
@@ -7940,9 +7965,9 @@
   "stop": 105.9336,
   "target": 125.0029,
   "entry_date": "2026-12-11",
-  "last": 115.61,
-  "unrealized": 0.02807,
-  "days": 7
+  "last": 113.54,
+  "unrealized": 0.00963,
+  "days": 9
  },
  {
   "id": "2026-12-11-control-AMOT.TA",
@@ -7964,9 +7989,9 @@
   "stop": 1836.1992,
   "target": 2069.6016,
   "entry_date": "2026-12-14",
-  "last": 1874.0,
-  "unrealized": -0.0224,
-  "days": 6
+  "last": 1900.0,
+  "unrealized": -0.00881,
+  "days": 7
  },
  {
   "id": "2026-12-11-control-DOW",
@@ -8073,9 +8098,9 @@
   "stop": 648.6999,
   "target": 765.2802,
   "entry_date": "2026-12-14",
-  "last": 722.49,
-  "unrealized": 0.0493,
-  "days": 6
+  "last": 732.04,
+  "unrealized": 0.06319,
+  "days": 7
  },
  {
   "id": "2026-12-12-pick-CVNA",
@@ -8097,9 +8122,9 @@
   "stop": 73.8686,
   "target": 90.4327,
   "entry_date": "2026-12-14",
-  "last": 81.05,
-  "unrealized": 0.01941,
-  "days": 6
+  "last": 81.02,
+  "unrealized": 0.01903,
+  "days": 7
  },
  {
   "id": "2026-12-12-pick-RTX",
@@ -8200,7 +8225,7 @@
   "cases": 84,
   "horizon": 10,
   "atr": 13.972593670614168,
-  "status": "open",
+  "status": "closed",
   "ref_close": 300.29,
   "entry": 299.0,
   "stop": 278.0411,
@@ -8208,7 +8233,12 @@
   "entry_date": "2026-12-14",
   "last": 322.41,
   "unrealized": 0.07679,
-  "days": 6
+  "days": 7,
+  "outcome": -1,
+  "exit": 278.0411,
+  "exit_date": "2026-12-22",
+  "ret": -0.0716,
+  "market_ret": 0.03325
  },
  {
   "id": "2026-12-12-control-AVY",
@@ -8257,9 +8287,9 @@
   "stop": 66.6616,
   "target": 72.4468,
   "entry_date": "2026-12-14",
-  "last": 68.85,
-  "unrealized": 0.00229,
-  "days": 6
+  "last": 69.27,
+  "unrealized": 0.00841,
+  "days": 8
  },
  {
   "id": "2026-12-12-control-TDY",
@@ -8281,9 +8311,9 @@
   "stop": 632.0493,
   "target": 715.7213,
   "entry_date": "2026-12-14",
-  "last": 675.84,
-  "unrealized": 0.02259,
-  "days": 6
+  "last": 669.94,
+  "unrealized": 0.01365,
+  "days": 8
  },
  {
   "id": "2026-12-15-pick-DPZ",
@@ -8305,9 +8335,9 @@
   "stop": 338.2582,
   "target": 376.6937,
   "entry_date": "2026-12-16",
-  "last": 365.79,
-  "unrealized": 0.04043,
-  "days": 4
+  "last": 372.15,
+  "unrealized": 0.05854,
+  "days": 6
  },
  {
   "id": "2026-12-15-pick-TKO",
@@ -8329,9 +8359,9 @@
   "stop": 208.8543,
   "target": 237.4014,
   "entry_date": "2026-12-16",
-  "last": 220.4,
-  "unrealized": 0.0078,
-  "days": 4
+  "last": 223.87,
+  "unrealized": 0.02369,
+  "days": 6
  },
  {
   "id": "2026-12-15-pick-ESLT.TA",
@@ -8353,9 +8383,9 @@
   "stop": 264980.6961,
   "target": 303735.4814,
   "entry_date": "2026-12-16",
-  "last": 283000.0,
-  "unrealized": 0.01686,
-  "days": 4
+  "last": 279900.0,
+  "unrealized": 0.0057,
+  "days": 5
  },
  {
   "id": "2026-12-15-pick-AWK",
@@ -8377,9 +8407,9 @@
   "stop": 148.7154,
   "target": 162.0791,
   "entry_date": "2026-12-16",
-  "last": 151.5,
-  "unrealized": -0.0124,
-  "days": 4
+  "last": 152.28,
+  "unrealized": -0.00731,
+  "days": 6
  },
  {
   "id": "2026-12-15-pick-DIS",
@@ -8395,7 +8425,7 @@
   "cases": 61,
   "horizon": 10,
   "atr": 2.5853664767542117,
-  "status": "open",
+  "status": "closed",
   "ref_close": 130.94,
   "entry": 126.66,
   "stop": 122.782,
@@ -8403,7 +8433,12 @@
   "entry_date": "2026-12-16",
   "last": 130.73,
   "unrealized": 0.03063,
-  "days": 4
+  "days": 6,
+  "outcome": 1,
+  "exit": 134.4161,
+  "exit_date": "2026-12-23",
+  "ret": 0.05974,
+  "market_ret": 0.06494
  },
  {
   "id": "2026-12-15-control-LII",
@@ -8425,9 +8460,9 @@
   "stop": 331.9639,
   "target": 391.1722,
   "entry_date": "2026-12-16",
-  "last": 348.0,
-  "unrealized": -0.01202,
-  "days": 4
+  "last": 352.25,
+  "unrealized": 6e-05,
+  "days": 6
  },
  {
   "id": "2026-12-15-control-FICO",
@@ -8449,9 +8484,9 @@
   "stop": 580.5241,
   "target": 712.6918,
   "entry_date": "2026-12-16",
-  "last": 614.04,
-  "unrealized": -0.01838,
-  "days": 4
+  "last": 625.23,
+  "unrealized": -0.00046,
+  "days": 6
  },
  {
   "id": "2026-12-15-control-FIS",
@@ -8473,9 +8508,9 @@
   "stop": 21.0208,
   "target": 26.0283,
   "entry_date": "2026-12-16",
-  "last": 24.55,
-  "unrealized": 0.08047,
-  "days": 4
+  "last": 24.6,
+  "unrealized": 0.08268,
+  "days": 6
  },
  {
   "id": "2026-12-15-control-VRT",
@@ -8497,9 +8532,9 @@
   "stop": 155.2339,
   "target": 215.8821,
   "entry_date": "2026-12-16",
-  "last": 195.08,
-  "unrealized": 0.11038,
-  "days": 4
+  "last": 181.71,
+  "unrealized": 0.03418,
+  "days": 5
  },
  {
   "id": "2026-12-15-control-BAX",
@@ -8521,9 +8556,9 @@
   "stop": 24.0315,
   "target": 27.957,
   "entry_date": "2026-12-16",
-  "last": 25.76,
-  "unrealized": 0.01507,
-  "days": 4
+  "last": 26.4,
+  "unrealized": 0.04033,
+  "days": 6
  },
  {
   "id": "2026-12-16-pick-ELAL.TA",
@@ -8545,9 +8580,9 @@
   "stop": 1994.8868,
   "target": 2355.2263,
   "entry_date": "2026-12-17",
-  "last": 2129.0,
-  "unrealized": 0.00512,
-  "days": 3
+  "last": 2123.0,
+  "unrealized": 0.00228,
+  "days": 4
  },
  {
   "id": "2026-12-16-pick-ENLT.TA",
@@ -8569,9 +8604,9 @@
   "stop": 25377.8205,
   "target": 29644.359,
   "entry_date": "2026-12-17",
-  "last": 26960.0,
-  "unrealized": 0.00447,
-  "days": 3
+  "last": 26900.0,
+  "unrealized": 0.00223,
+  "days": 4
  },
  {
   "id": "2026-12-16-pick-YUM",
@@ -8647,9 +8682,9 @@
   "stop": 133.3617,
   "target": 154.2667,
   "entry_date": "2026-12-15",
-  "last": 138.99,
-  "unrealized": -0.01105,
-  "days": 5
+  "last": 140.65,
+  "unrealized": 0.00078,
+  "days": 7
  },
  {
   "id": "2026-12-16-control-CHTR",
@@ -8671,9 +8706,9 @@
   "stop": 162.559,
   "target": 201.5921,
   "entry_date": "2026-12-15",
-  "last": 174.92,
-  "unrealized": -0.0052,
-  "days": 5
+  "last": 179.18,
+  "unrealized": 0.01906,
+  "days": 7
  },
  {
   "id": "2026-12-16-control-LMT",
@@ -8749,9 +8784,9 @@
   "stop": 316.4985,
   "target": 381.0629,
   "entry_date": "2026-12-15",
-  "last": 362.5,
-  "unrealized": 0.07092,
-  "days": 5
+  "last": 364.73,
+  "unrealized": 0.07752,
+  "days": 7
  },
  {
   "id": "2026-12-16-control-ICL.TA",
@@ -8773,9 +8808,9 @@
   "stop": 1429.8538,
   "target": 1613.2924,
   "entry_date": "2026-12-17",
-  "last": 1482.0,
-  "unrealized": -0.00754,
-  "days": 3
+  "last": 1526.0,
+  "unrealized": 0.02197,
+  "days": 4
  },
  {
   "id": "2026-12-17-pick-FFIV",
@@ -8797,9 +8832,9 @@
   "stop": 407.0942,
   "target": 508.8115,
   "entry_date": "2026-12-17",
-  "last": 453.54,
-  "unrealized": 0.02694,
-  "days": 3
+  "last": 448.04,
+  "unrealized": 0.01446,
+  "days": 5
  },
  {
   "id": "2026-12-17-pick-AMT",
@@ -8821,9 +8856,9 @@
   "stop": 186.9381,
   "target": 206.7138,
   "entry_date": "2026-12-17",
-  "last": 199.07,
-  "unrealized": 0.02713,
-  "days": 3
+  "last": 201.18,
+  "unrealized": 0.03803,
+  "days": 5
  },
  {
   "id": "2026-12-17-pick-PG",
@@ -8845,9 +8880,9 @@
   "stop": 166.381,
   "target": 178.918,
   "entry_date": "2026-12-17",
-  "last": 173.06,
-  "unrealized": 0.01316,
-  "days": 3
+  "last": 175.13,
+  "unrealized": 0.02529,
+  "days": 5
  },
  {
   "id": "2026-12-17-pick-DGX",
@@ -8869,9 +8904,9 @@
   "stop": 259.4062,
   "target": 285.0077,
   "entry_date": "2026-12-17",
-  "last": 268.34,
-  "unrealized": -1e-05,
-  "days": 3
+  "last": 270.49,
+  "unrealized": 0.00802,
+  "days": 5
  },
  {
   "id": "2026-12-17-pick-P",
@@ -8893,9 +8928,9 @@
   "stop": 115.3822,
   "target": 152.8456,
   "entry_date": "2026-12-17",
-  "last": 137.17,
-  "unrealized": 0.07123,
-  "days": 3
+  "last": 136.57,
+  "unrealized": 0.06654,
+  "days": 4
  },
  {
   "id": "2026-12-17-control-BEN",
@@ -8917,9 +8952,9 @@
   "stop": 29.0364,
   "target": 33.7573,
   "entry_date": "2026-12-17",
-  "last": 30.92,
-  "unrealized": 0.00863,
-  "days": 3
+  "last": 31.24,
+  "unrealized": 0.01908,
+  "days": 5
  },
  {
   "id": "2026-12-17-control-BALL",
@@ -8941,9 +8976,9 @@
   "stop": 59.4739,
   "target": 66.8721,
   "entry_date": "2026-12-17",
-  "last": 62.71,
-  "unrealized": 0.01093,
-  "days": 3
+  "last": 63.98,
+  "unrealized": 0.03144,
+  "days": 5
  },
  {
   "id": "2026-12-17-control-NICE.TA",
@@ -8965,9 +9000,9 @@
   "stop": 27632.235,
   "target": 32365.53,
   "entry_date": "2026-12-16",
-  "last": 29850.0,
-  "unrealized": 0.02041,
-  "days": 4
+  "last": 30100.0,
+  "unrealized": 0.02897,
+  "days": 5
  },
  {
   "id": "2026-12-17-control-HD",
@@ -8989,9 +9024,9 @@
   "stop": 312.8641,
   "target": 349.0618,
   "entry_date": "2026-12-17",
-  "last": 327.56,
-  "unrealized": 0.00659,
-  "days": 3
+  "last": 331.41,
+  "unrealized": 0.01844,
+  "days": 5
  },
  {
   "id": "2026-12-17-control-PSX",
@@ -9013,9 +9048,9 @@
   "stop": 225.0697,
   "target": 261.3106,
   "entry_date": "2026-12-17",
-  "last": 248.6,
-  "unrealized": 0.04678,
-  "days": 3
+  "last": 251.31,
+  "unrealized": 0.05821,
+  "days": 4
  },
  {
   "id": "2026-12-18-pick-LYV",
@@ -9037,9 +9072,9 @@
   "stop": 186.5804,
   "target": 205.8092,
   "entry_date": "2026-12-17",
-  "last": 190.85,
-  "unrealized": -0.01259,
-  "days": 3
+  "last": 195.89,
+  "unrealized": 0.01353,
+  "days": 5
  },
  {
   "id": "2026-12-18-pick-ANET",
@@ -9061,9 +9096,9 @@
   "stop": 193.3974,
   "target": 246.2052,
   "entry_date": "2026-12-17",
-  "last": 230.67,
-  "unrealized": 0.09172,
-  "days": 3
+  "last": 226.3,
+  "unrealized": 0.07101,
+  "days": 4
  },
  {
   "id": "2026-12-18-pick-CCI",
@@ -9085,9 +9120,9 @@
   "stop": 83.4891,
   "target": 94.3518,
   "entry_date": "2026-12-17",
-  "last": 89.96,
-  "unrealized": 0.03122,
-  "days": 3
+  "last": 90.51,
+  "unrealized": 0.03753,
+  "days": 5
  },
  {
   "id": "2026-12-18-pick-BIIB",
@@ -9109,9 +9144,9 @@
   "stop": 284.1722,
   "target": 332.1956,
   "entry_date": "2026-12-17",
-  "last": 297.38,
-  "unrealized": -0.01083,
-  "days": 3
+  "last": 300.63,
+  "unrealized": -0.0,
+  "days": 5
  },
  {
   "id": "2026-12-18-pick-AMGN",
@@ -9133,9 +9168,9 @@
   "stop": 447.5262,
   "target": 499.9176,
   "entry_date": "2026-12-17",
-  "last": 470.13,
-  "unrealized": 0.00955,
-  "days": 3
+  "last": 473.88,
+  "unrealized": 0.01762,
+  "days": 5
  },
  {
   "id": "2026-12-18-control-NOW",
@@ -9157,9 +9192,9 @@
   "stop": 70.4378,
   "target": 90.1245,
   "entry_date": "2026-12-17",
-  "last": 78.59,
-  "unrealized": 0.01915,
-  "days": 3
+  "last": 78.9,
+  "unrealized": 0.02318,
+  "days": 4
  },
  {
   "id": "2026-12-18-control-CTAS",
@@ -9181,9 +9216,9 @@
   "stop": 214.6223,
   "target": 236.7554,
   "entry_date": "2026-12-17",
-  "last": 223.06,
-  "unrealized": 0.00327,
-  "days": 3
+  "last": 225.12,
+  "unrealized": 0.01255,
+  "days": 5
  },
  {
   "id": "2026-12-18-control-STZ",
@@ -9205,9 +9240,9 @@
   "stop": 130.4823,
   "target": 147.0053,
   "entry_date": "2026-12-17",
-  "last": 132.95,
-  "unrealized": -0.02385,
-  "days": 3
+  "last": 134.63,
+  "unrealized": -0.0115,
+  "days": 5
  },
  {
   "id": "2026-12-18-control-VRTX",
@@ -9229,9 +9264,9 @@
   "stop": 491.0461,
   "target": 565.0378,
   "entry_date": "2026-12-17",
-  "last": 524.14,
-  "unrealized": 0.01485,
-  "days": 3
+  "last": 522.31,
+  "unrealized": 0.0113,
+  "days": 5
  },
  {
   "id": "2026-12-18-control-CSCO",
@@ -9253,9 +9288,9 @@
   "stop": 114.8771,
   "target": 136.2459,
   "entry_date": "2026-12-17",
-  "last": 131.5,
-  "unrealized": 0.07637,
-  "days": 3
+  "last": 131.09,
+  "unrealized": 0.07301,
+  "days": 5
  },
  {
   "id": "2026-12-19-pick-CTAS",
@@ -9277,9 +9312,9 @@
   "stop": 219.1871,
   "target": 242.5357,
   "entry_date": "2026-12-18",
-  "last": 223.06,
-  "unrealized": -0.01873,
-  "days": 2
+  "last": 225.12,
+  "unrealized": -0.00965,
+  "days": 4
  },
  {
   "id": "2026-12-19-pick-RVTY",
@@ -9301,9 +9336,9 @@
   "stop": 148.6919,
   "target": 174.3363,
   "entry_date": "2026-12-18",
-  "last": 158.39,
-  "unrealized": 0.00581,
-  "days": 2
+  "last": 157.83,
+  "unrealized": 0.00225,
+  "days": 4
  },
  {
   "id": "2026-12-19-pick-WDC",
@@ -9325,9 +9360,9 @@
   "stop": 333.613,
   "target": 448.9239,
   "entry_date": "2026-12-18",
-  "last": 366.45,
-  "unrealized": -0.01655,
-  "days": 2
+  "last": 362.62,
+  "unrealized": -0.02685,
+  "days": 4
  },
  {
   "id": "2026-12-19-pick-TMO",
@@ -9349,9 +9384,9 @@
   "stop": 682.0832,
   "target": 773.0635,
   "entry_date": "2026-12-18",
-  "last": 721.57,
-  "unrealized": 0.01136,
-  "days": 2
+  "last": 719.78,
+  "unrealized": 0.00885,
+  "days": 4
  },
  {
   "id": "2026-12-19-pick-NRG",
@@ -9373,9 +9408,9 @@
   "stop": 98.5772,
   "target": 119.7657,
   "entry_date": "2026-12-18",
-  "last": 109.08,
-  "unrealized": 0.03106,
-  "days": 2
+  "last": 108.79,
+  "unrealized": 0.02832,
+  "days": 4
  },
  {
   "id": "2026-12-19-control-RVTY",
@@ -9397,9 +9432,9 @@
   "stop": 148.6919,
   "target": 174.3363,
   "entry_date": "2026-12-18",
-  "last": 158.39,
-  "unrealized": 0.00581,
-  "days": 2
+  "last": 157.83,
+  "unrealized": 0.00225,
+  "days": 4
  },
  {
   "id": "2026-12-19-control-PSA",
@@ -9421,9 +9456,9 @@
   "stop": 314.6355,
   "target": 343.1789,
   "entry_date": "2026-12-18",
-  "last": 320.59,
-  "unrealized": -0.01248,
-  "days": 2
+  "last": 325.7,
+  "unrealized": 0.00328,
+  "days": 4
  },
  {
   "id": "2026-12-19-control-TRMB",
@@ -9445,9 +9480,9 @@
   "stop": 53.6997,
   "target": 62.1007,
   "entry_date": "2026-12-18",
-  "last": 56.29,
-  "unrealized": -0.00522,
-  "days": 2
+  "last": 56.42,
+  "unrealized": -0.00292,
+  "days": 4
  },
  {
   "id": "2026-12-19-control-CL",
@@ -9469,9 +9504,9 @@
   "stop": 91.2397,
   "target": 100.4506,
   "entry_date": "2026-12-18",
-  "last": 94.53,
-  "unrealized": 0.00083,
-  "days": 2
+  "last": 95.81,
+  "unrealized": 0.0144,
+  "days": 4
  },
  {
   "id": "2026-12-19-control-STE",
@@ -9493,9 +9528,9 @@
   "stop": 238.9452,
   "target": 264.2497,
   "entry_date": "2026-12-18",
-  "last": 248.71,
-  "unrealized": 0.00388,
-  "days": 2
+  "last": 250.5,
+  "unrealized": 0.01111,
+  "days": 4
  },
  {
   "id": "2026-12-22-pick-OPCE.TA",
@@ -9517,9 +9552,9 @@
   "stop": 10960.0165,
   "target": 12759.967,
   "entry_date": "2026-12-21",
-  "last": 11380.0,
-  "unrealized": -0.01707,
-  "days": 1
+  "last": 11350.0,
+  "unrealized": -0.01967,
+  "days": 2
  },
  {
   "id": "2026-12-22-pick-GM",
@@ -9535,8 +9570,15 @@
   "cases": 78,
   "horizon": 10,
   "atr": 3.177484773102064,
-  "status": "pending",
-  "ref_close": 91.43
+  "status": "open",
+  "ref_close": 91.43,
+  "entry": 91.75,
+  "stop": 86.9838,
+  "target": 101.2825,
+  "entry_date": "2026-12-22",
+  "last": 90.61,
+  "unrealized": -0.01393,
+  "days": 2
  },
  {
   "id": "2026-12-22-pick-BIG.TA",
@@ -9558,9 +9600,9 @@
   "stop": 71658.8424,
   "target": 82882.3151,
   "entry_date": "2026-12-21",
-  "last": 77610.0,
-  "unrealized": 0.02781,
-  "days": 1
+  "last": 77720.0,
+  "unrealized": 0.02927,
+  "days": 2
  },
  {
   "id": "2026-12-22-pick-FOX",
@@ -9576,8 +9618,15 @@
   "cases": 87,
   "horizon": 10,
   "atr": 1.8614919764282511,
-  "status": "pending",
-  "ref_close": 64.13
+  "status": "open",
+  "ref_close": 64.13,
+  "entry": 64.63,
+  "stop": 61.8378,
+  "target": 70.2145,
+  "entry_date": "2026-12-22",
+  "last": 65.37,
+  "unrealized": 0.00995,
+  "days": 1
  },
  {
   "id": "2026-12-22-pick-CSCO",
@@ -9593,8 +9642,15 @@
   "cases": 87,
   "horizon": 10,
   "atr": 4.881135004715182,
-  "status": "pending",
-  "ref_close": 131.5
+  "status": "open",
+  "ref_close": 131.5,
+  "entry": 130.78,
+  "stop": 123.4583,
+  "target": 145.4234,
+  "entry_date": "2026-12-22",
+  "last": 131.09,
+  "unrealized": 0.00087,
+  "days": 2
  },
  {
   "id": "2026-12-22-control-ZBRA",
@@ -9610,8 +9666,15 @@
   "cases": 70,
   "horizon": 10,
   "atr": 11.796274315112331,
-  "status": "pending",
-  "ref_close": 327.53
+  "status": "open",
+  "ref_close": 327.53,
+  "entry": 327.53,
+  "stop": 309.8356,
+  "target": 362.9188,
+  "entry_date": "2026-12-22",
+  "last": 324.69,
+  "unrealized": -0.01017,
+  "days": 2
  },
  {
   "id": "2026-12-22-control-MCO",
@@ -9627,8 +9690,15 @@
   "cases": 82,
   "horizon": 10,
   "atr": 12.374217211366975,
-  "status": "pending",
-  "ref_close": 479.14
+  "status": "open",
+  "ref_close": 479.14,
+  "entry": 481.23,
+  "stop": 462.6687,
+  "target": 518.3527,
+  "entry_date": "2026-12-22",
+  "last": 481.99,
+  "unrealized": 8e-05,
+  "days": 2
  },
  {
   "id": "2026-12-22-control-ESLT.TA",
@@ -9650,9 +9720,9 @@
   "stop": 264734.8234,
   "target": 302130.3531,
   "entry_date": "2026-12-21",
-  "last": 283000.0,
-  "unrealized": 0.01942,
-  "days": 1
+  "last": 279900.0,
+  "unrealized": 0.00824,
+  "days": 2
  },
  {
   "id": "2026-12-22-control-KEYS",
@@ -9668,8 +9738,15 @@
   "cases": 80,
   "horizon": 10,
   "atr": 13.226595676638006,
-  "status": "pending",
-  "ref_close": 329.13
+  "status": "open",
+  "ref_close": 329.13,
+  "entry": 319.14,
+  "stop": 299.3001,
+  "target": 358.8198,
+  "entry_date": "2026-12-22",
+  "last": 315.08,
+  "unrealized": -0.01422,
+  "days": 1
  },
  {
   "id": "2026-12-22-control-APH",
@@ -9685,8 +9762,15 @@
   "cases": 108,
   "horizon": 10,
   "atr": 3.559536660636931,
-  "status": "pending",
-  "ref_close": 79.21
+  "status": "open",
+  "ref_close": 79.21,
+  "entry": 76.88,
+  "stop": 71.5407,
+  "target": 87.5586,
+  "entry_date": "2026-12-22",
+  "last": 78.31,
+  "unrealized": 0.0171,
+  "days": 2
  },
  {
   "id": "2026-12-23-pick-DANE.TA",
@@ -9702,8 +9786,15 @@
   "cases": 58,
   "horizon": 10,
   "atr": 1492.5032661529228,
-  "status": "pending",
-  "ref_close": 47100.0
+  "status": "open",
+  "ref_close": 47100.0,
+  "entry": 47050.0,
+  "stop": 44811.2451,
+  "target": 51527.5098,
+  "entry_date": "2026-12-22",
+  "last": 47290.0,
+  "unrealized": 0.0036,
+  "days": 1
  },
  {
   "id": "2026-12-23-pick-WELL",
@@ -9719,8 +9810,15 @@
   "cases": 104,
   "horizon": 10,
   "atr": 5.216080343431188,
-  "status": "pending",
-  "ref_close": 255.56
+  "status": "open",
+  "ref_close": 255.56,
+  "entry": 257.54,
+  "stop": 249.7159,
+  "target": 273.1882,
+  "entry_date": "2026-12-22",
+  "last": 262.81,
+  "unrealized": 0.01896,
+  "days": 2
  },
  {
   "id": "2026-12-23-pick-VST",
@@ -9736,8 +9834,15 @@
   "cases": 103,
   "horizon": 10,
   "atr": 6.482584467920271,
-  "status": "pending",
-  "ref_close": 148.9
+  "status": "open",
+  "ref_close": 148.9,
+  "entry": 147.28,
+  "stop": 137.5561,
+  "target": 166.7278,
+  "entry_date": "2026-12-22",
+  "last": 148.22,
+  "unrealized": 0.00488,
+  "days": 1
  },
  {
   "id": "2026-12-23-pick-AMZN",
@@ -9753,8 +9858,15 @@
   "cases": 87,
   "horizon": 10,
   "atr": 8.221363234310399,
-  "status": "pending",
-  "ref_close": 269.62
+  "status": "open",
+  "ref_close": 269.62,
+  "entry": 270.8,
+  "stop": 258.4679,
+  "target": 295.4641,
+  "entry_date": "2026-12-22",
+  "last": 273.24,
+  "unrealized": 0.00751,
+  "days": 2
  },
  {
   "id": "2026-12-23-pick-TEVA.TA",
@@ -9770,8 +9882,15 @@
   "cases": 80,
   "horizon": 10,
   "atr": 363.4237845927194,
-  "status": "pending",
-  "ref_close": 13290.0
+  "status": "open",
+  "ref_close": 13290.0,
+  "entry": 13160.0,
+  "stop": 12614.8643,
+  "target": 14250.2714,
+  "entry_date": "2026-12-22",
+  "last": 13440.0,
+  "unrealized": 0.01978,
+  "days": 1
  },
  {
   "id": "2026-12-23-control-TMUS",
@@ -9787,8 +9906,15 @@
   "cases": 79,
   "horizon": 10,
   "atr": 5.09239273137763,
-  "status": "pending",
-  "ref_close": 168.55
+  "status": "open",
+  "ref_close": 168.55,
+  "entry": 169.86,
+  "stop": 162.2214,
+  "target": 185.1372,
+  "entry_date": "2026-12-22",
+  "last": 169.48,
+  "unrealized": -0.00374,
+  "days": 2
  },
  {
   "id": "2026-12-23-control-ORA.TA",
@@ -9804,8 +9930,15 @@
   "cases": 63,
   "horizon": 10,
   "atr": 996.1505522338491,
-  "status": "pending",
-  "ref_close": 30070.0
+  "status": "open",
+  "ref_close": 30070.0,
+  "entry": 30070.0,
+  "stop": 28575.7742,
+  "target": 33058.4517,
+  "entry_date": "2026-12-22",
+  "last": 30180.0,
+  "unrealized": 0.00216,
+  "days": 1
  },
  {
   "id": "2026-12-23-control-MRSH",
@@ -9821,8 +9954,15 @@
   "cases": 86,
   "horizon": 10,
   "atr": 4.366386225769235,
-  "status": "pending",
-  "ref_close": 207.55
+  "status": "open",
+  "ref_close": 207.55,
+  "entry": 210.29,
+  "stop": 203.7404,
+  "target": 223.3892,
+  "entry_date": "2026-12-22",
+  "last": 211.73,
+  "unrealized": 0.00535,
+  "days": 2
  },
  {
   "id": "2026-12-23-control-ULTA",
@@ -9838,8 +9978,15 @@
   "cases": 81,
   "horizon": 10,
   "atr": 23.516026191561956,
-  "status": "pending",
-  "ref_close": 611.43
+  "status": "open",
+  "ref_close": 611.43,
+  "entry": 616.35,
+  "stop": 581.0759,
+  "target": 686.8981,
+  "entry_date": "2026-12-22",
+  "last": 612.99,
+  "unrealized": -0.00695,
+  "days": 2
  },
  {
   "id": "2026-12-23-control-YUM",
@@ -9855,7 +10002,184 @@
   "cases": 85,
   "horizon": 10,
   "atr": 3.3739592271336845,
+  "status": "open",
+  "ref_close": 162.05,
+  "entry": 163.52,
+  "stop": 158.4591,
+  "target": 173.6419,
+  "entry_date": "2026-12-22",
+  "last": 165.73,
+  "unrealized": 0.01202,
+  "days": 2
+ },
+ {
+  "id": "2026-12-24-pick-MCK",
+  "kind": "pick",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "MCK",
+  "name": "McKesson",
+  "market": "US",
+  "direction": 1,
+  "score": 84.2,
+  "win_rate": 0.5309734513274337,
+  "cases": 113,
+  "horizon": 10,
+  "atr": 22.438750596478435,
   "status": "pending",
-  "ref_close": 162.05
+  "ref_close": 1086.48
+ },
+ {
+  "id": "2026-12-24-pick-HCA",
+  "kind": "pick",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "HCA",
+  "name": "HCA Healthcare",
+  "market": "US",
+  "direction": 1,
+  "score": 89.3,
+  "win_rate": 0.46236559139784944,
+  "cases": 93,
+  "horizon": 10,
+  "atr": 14.136805264399829,
+  "status": "pending",
+  "ref_close": 509.41
+ },
+ {
+  "id": "2026-12-24-pick-RTX",
+  "kind": "pick",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "RTX",
+  "name": "RTX Corporation",
+  "market": "US",
+  "direction": 1,
+  "score": 83.9,
+  "win_rate": 0.5157894736842106,
+  "cases": 95,
+  "horizon": 10,
+  "atr": 4.214576825416085,
+  "status": "pending",
+  "ref_close": 209.39
+ },
+ {
+  "id": "2026-12-24-pick-UHS",
+  "kind": "pick",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "UHS",
+  "name": "Universal Health Services",
+  "market": "US",
+  "direction": 1,
+  "score": 85.9,
+  "win_rate": 0.4935064935064935,
+  "cases": 77,
+  "horizon": 10,
+  "atr": 5.509576351389793,
+  "status": "pending",
+  "ref_close": 195.48
+ },
+ {
+  "id": "2026-12-24-pick-MSI",
+  "kind": "pick",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "MSI",
+  "name": "Motorola Solutions",
+  "market": "US",
+  "direction": 1,
+  "score": 82.5,
+  "win_rate": 0.5263157894736842,
+  "cases": 95,
+  "horizon": 10,
+  "atr": 10.994911496596718,
+  "status": "pending",
+  "ref_close": 564.58
+ },
+ {
+  "id": "2026-12-24-control-PEG",
+  "kind": "control",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "PEG",
+  "name": "Public Service Enterprise Group",
+  "market": "US",
+  "direction": 1,
+  "score": 68.3,
+  "win_rate": 0.4024390243902439,
+  "cases": 82,
+  "horizon": 10,
+  "atr": 1.2513987329896827,
+  "status": "pending",
+  "ref_close": 75.02
+ },
+ {
+  "id": "2026-12-24-control-NVR",
+  "kind": "control",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "NVR",
+  "name": "NVR, Inc.",
+  "market": "US",
+  "direction": 1,
+  "score": 75.0,
+  "win_rate": 0.41379310344827586,
+  "cases": 58,
+  "horizon": 10,
+  "atr": 178.86770913342943,
+  "status": "pending",
+  "ref_close": 4828.5898
+ },
+ {
+  "id": "2026-12-24-control-AVY",
+  "kind": "control",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "AVY",
+  "name": "Avery Dennison",
+  "market": "US",
+  "direction": 1,
+  "score": 32.0,
+  "win_rate": 0.38461538461538464,
+  "cases": 65,
+  "horizon": 10,
+  "atr": 3.706164796287248,
+  "status": "pending",
+  "ref_close": 173.58
+ },
+ {
+  "id": "2026-12-24-control-REGN",
+  "kind": "control",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "REGN",
+  "name": "Regeneron Pharmaceuticals",
+  "market": "US",
+  "direction": 1,
+  "score": 79.9,
+  "win_rate": 0.36904761904761907,
+  "cases": 84,
+  "horizon": 10,
+  "atr": 25.1283146263139,
+  "status": "pending",
+  "ref_close": 1043.34
+ },
+ {
+  "id": "2026-12-24-control-ADBE",
+  "kind": "control",
+  "run_date": "2026-12-24",
+  "signal_date": "2026-12-23",
+  "sym": "ADBE",
+  "name": "Adobe Inc.",
+  "market": "US",
+  "direction": 1,
+  "score": 11.7,
+  "win_rate": 0.3793103448275862,
+  "cases": 58,
+  "horizon": 10,
+  "atr": 7.594104863746992,
+  "status": "pending",
+  "ref_close": 205.06
  }
 ]
